@@ -1,0 +1,405 @@
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    margin-top: 70px; /* To avoid navbar overlap */
+}
+
+/* Navbar styles */
+.navbar {
+    background-color: #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(37, 132, 137, 0.1);
+}
+
+/* Logo styles */
+.navbar .logo h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+.navbar .logo h2 a {
+    text-decoration: none;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/* Menu items styles */
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu ul li {
+    margin: 0;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #eea5a5;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.menu ul li a:hover {
+    background-color: #4429cb;
+    transform: scale(1.1);
+}
+
+      
+
+/* Home container with background image */
+.home-container {
+    background-image: url('image/rooms/1.png'); /* Replace this with your actual image path */
+    background-size: cover; /* Ensures the image covers the entire container */
+    background-position: center; /* Centers the background image */
+    height: 100vh; /* Makes the container take full height of the screen */
+    display: flex; /* Use flexbox for centering content */
+    justify-content: center; /* Center content horizontally */
+    align-items: center; /* Center content vertically */
+    color: white; /* Text color */
+}
+
+
+/* Home content (text, button) styling */
+.home-content {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background for readability */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+.home-content h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.home-content .btn {
+    padding: 15px 30px;
+    background-color: #28a745;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.home-content .btn:hover {
+    background-color: #218838;
+}
+
+
+
+
+/* Login Container */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url('image/rooms/1.png'); /* Background image */
+    background-size: cover;
+    background-position: center;
+}
+
+/* Login Form */
+.login-form {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px;
+}
+
+/* Form Title */
+.login-form h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input Fields */
+.login-form input[type="email"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Login Button */
+.login-form .btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-form .btn:hover {
+    background-color: #45a049;
+}
+
+/* Error Message */
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Signup Link */
+.signup-link {
+    margin-top: 15px;
+}
+
+.signup-link a {
+    text-decoration: none;
+    color: #4CAF50;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+/* Full-screen background for rooms section */
+.rooms-container {
+    background-image: url('https://source.unsplash.com/1600x900/?hotel,room'); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+    height: 100vh;
+}
+
+/* Content container for the rooms section */
+.rooms-content {
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent dark background */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Heading for rooms */
+.rooms-content h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Rooms container grid */
+.rooms {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Individual room card styling */
+.room {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    width: calc(50% - 10px);
+    text-align: center;
+    color: #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Room image styling */
+.room img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Room title styling */
+.room h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Room price styling */
+.room p {
+    font-size: 18px;
+    color: #4CAF50;
+    margin-bottom: 20px;
+}
+
+/* Room hover effect */
+.room:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Booking button */
+.room .btn {
+    padding: 12px 20px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.room .btn:hover {
+    background-color: #45a049;
+}
+
+/* Responsive Design for smaller screens */
+@media (max-width: 768px) {
+    .rooms {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .room {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .rooms-content {
+        padding: 20px;
+    }
+
+    .rooms-content h1 {
+        font-size: 28px;
+    }
+
+    .room .btn {
+        font-size: 16px;
+        padding: 10px 18px;
+    }
+}
+
+
+
+
+/* Full-screen background for the About section */
+.about-container {
+    background-image: url('<?php echo $about_background_image_url; ?>'); /* PHP dynamically injects the background image URL */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* About content container */
+.about-content {
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent dark background for better readability */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 800px;
+}
+
+.about-content h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.about-content p {
+    font-size: 18px;
+    margin: 15px 0;
+    line-height: 1.6;
+    color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about-content {
+        width: 90%; /* Adjust width for mobile */
+        padding: 20px;
+    }
+
+    .about-content h1 {
+        font-size: 28px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+    }
+}
+
+
+
+footer {
+    background-color: #333; /* Dark background for the footer */
+    color: #fff; /* White text color */
+    text-align: center; /* Center text alignment */
+    padding: 20px 0; /* Padding for top and bottom */
+}
+
+.footer-content {
+    max-width: 1200px; /* Maximum width for the footer content */
+    margin: 0 auto; /* Center the footer content */
+}
+
+
+/* registor page */
+
